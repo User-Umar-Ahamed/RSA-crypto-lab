@@ -1,7 +1,5 @@
 # 🔐 RSA Crypto Lab  
 ### 🧪 Secure Encryption & Decryption System (Python)  
-### 👨‍💻 Developed by Umar Ahamed  
-
 ---
 
 ## 📌 Overview  
@@ -89,9 +87,6 @@ python RSA.py
 rsa-crypto-lab/
 │── RSA.py
 │── README.md
-│── examples/
-│   └── sample.txt
-│── screenshots/
 ```
 ## 🧠 Use Cases  
 
